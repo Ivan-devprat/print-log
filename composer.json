@@ -1,7 +1,7 @@
 {
     "name": "ivan-devprat/print_log",
     "description": "print_log(): log any variable to the PHP error log, with optional type info, for debugging.",
-    "licence": "GPL-3.0-or-later",
+    "license": "GPL-3.0-or-later",
     "type": "library",
     "require": {
         "php": "^8.0"
