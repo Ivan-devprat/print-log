@@ -3,10 +3,10 @@ A simple helper function for debugging PHP projects, if, like me, you prefer to 
 
 Easily logs any variable as readable dump to the PHP error log for debugging.
 
-##Usage
-- You may use PrintLog::log().
+## Usage
+- You may use `PrintLog::log()`.
 - You'd probably be better off using the global function `print_log($var, $use_type)` because simplicity is the whole point of this package.
 
-##Arguments
-- `$var` is the variable you want to diplay in the log. Uses print_r()
-- (Optional) `$use_type` Set to true if you want the type and length of the variable. Uses var_dump()
+## Arguments
+- **`$var`** is the variable you want to diplay in the log. Uses `print_r()`
+- (Optional) **`$use_type`** Set to true if you want the type and length of the variable. Uses `var_dump()`
